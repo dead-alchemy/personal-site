@@ -2,27 +2,61 @@ import Head from "next/head";
 
 import {Badge} from "@/components/ui/badge";
 
-const tones = ["blue", "green", "gold", "red"];
-
-const skills = [
-	"Angular",
-	"React",
-	"TypeScript",
-	"JavaScript",
-	"SQL",
-	"NoSQL",
-	"Node",
-	"Jest",
-	"UI / UX",
-	"Material UI",
-	"Bootstrap",
-	"ETL Development",
-	"SAS",
-	"Tableau",
-	"Jenkins",
-	"Docker",
-	"Bash",
-	"AI-assisted development (Claude)",
+const skillGroups = [
+	{
+		label: "Frontend",
+		tone: "blue",
+		skills: [
+			"Angular",
+			"React",
+			"Next.js",
+			"TypeScript",
+			"JavaScript",
+			"HTML",
+			"CSS",
+			"Material UI",
+			"Bootstrap",
+			"UI/UX and mockups",
+		],
+	},
+	{
+		label: "Backend & Data",
+		tone: "green",
+		skills: [
+			"Node.js",
+			"Go",
+			"REST APIs",
+			"SQL",
+			"NoSQL",
+			"ETL pipelines",
+			"Tableau",
+			"SAS",
+		],
+	},
+	{
+		label: "DevOps & Tools",
+		tone: "gold",
+		skills: [
+			"AWS",
+			"Docker",
+			"Jenkins",
+			"Bash",
+			"Git",
+			"Cloudflare Pages",
+			"Netlify",
+		],
+	},
+	{
+		label: "Practices",
+		tone: "red",
+		skills: [
+			"Agile/Scrum",
+			"Jest unit testing",
+			"Code review",
+			"Mentoring",
+			"AI-assisted development (Claude)",
+		],
+	},
 ];
 
 const jobs = [
@@ -31,21 +65,50 @@ const jobs = [
 		company: "Capital One",
 		companyNote: "formerly Discover Financial Services, acquired 2025",
 		location: "West Valley, UT",
-		dates: "July 2016 – Current",
+		dates: "July 2016 – Present",
 		highlights: [
-			"Led the Discover-to-Capital One hierarchy data integration (Apr 2025 – Feb 2026); solely responsible for designing and executing the queries and ETL pipelines that migrated and fed hierarchy data to 7 downstream teams, including 4 critical reporting systems.",
-			"Built an AI-assisted shared component library (Calendar, Table, and other reusable UI components) adopted by 2 teams (26 developers combined), cutting initial component delivery time by roughly 33–50%.",
-			"Building Angular (previously React) applications to give Capital One/Discover employees access to meaningful data trends and support daily operational functions.",
-			"Converting legacy applications to modern UI and technologies.",
+			"Own applications end to end, from database queries and Node APIs to AWS infrastructure, Angular and React front ends, and CSS styling.",
+			"Led the hierarchy data integration during the Discover-to-Capital One merger, designing the SQL queries and ETL pipelines that combined two hierarchy systems and fed 7 downstream teams, including 4 critical reporting systems, affecting 3,000+ users.",
+			"Built the Angular front end for the hierarchy application, giving 1,000+ managers a single view of team structure, roles, and job expectations.",
+			"Developed a memo assistant tool used by 300+ customer service agents, standardizing call notes across teams and saving each agent 2–3 hours per week (600+ hours weekly overall).",
+			"Built an attendance tracking application for 1,000+ users that combines HR data with team leader input to track tardies and no call/no shows, including the Node APIs, front end, and Tableau reporting.",
+			"Created an AI-assisted shared component library (Calendar, Table, and other reusable components) adopted by 2 teams with 26 developers, cutting initial component delivery time by 33–50%.",
+			"Migrated 5 internal applications from ColdFusion to React, including memo taking, coaching, and performance management tools, improving speed, reducing defects, and shortening development time.",
+			"Helped lead the team's transition from React to Angular, mentoring developers on Angular patterns and problem solving.",
+			"Mentored 8+ developers, onboarded 5 new team members, and led code reviews and pull requests; wrote Jest tests to meet an 80% coverage standard.",
 		],
 	},
 	{
 		title: "Senior Sales Associate",
 		company: "Discover Financial Services",
-		location: "West Valley",
+		location: "West Valley, UT",
 		dates: "August 2013 – July 2016",
-		summary:
-			"Sold personal loan programs by understanding customer needs and matching them to the right solution — built a foundation in client communication and needs assessment.",
+		highlights: [
+			"Matched customers to personal loan programs through needs assessment, building a foundation in client communication.",
+		],
+	},
+];
+
+const projects = [
+	{
+		name: "Blogging platform",
+		tech: "Next.js",
+		description:
+			"Blog that registers a \"like\" only after a reader scrolls through 90% of a post, rewarding real engagement over clicks.",
+	},
+	{
+		name: "DaysToHalloween.com",
+		tech: "Cloudflare Pages",
+		description:
+			"Countdown site that switches to an interactive themed experience during Halloween.",
+	},
+	{
+		name: "Go Todo API",
+		tech: "Go, Gin",
+		description:
+			"REST API for managing tasks, with request validation, CORS handling, security headers, and environment-based configuration.",
+		link: "https://github.com/dead-alchemy/go-todo",
+		linkLabel: "github.com/dead-alchemy/go-todo",
 	},
 ];
 
@@ -98,39 +161,45 @@ const Resume = () => {
 						</a>
 						<span>/</span>
 						<span>Salt Lake City, UT</span>
+						<span>/</span>
+						<a
+							href="https://github.com/dead-alchemy"
+							className="transition-colors hover:text-foreground"
+						>
+							github.com/dead-alchemy
+						</a>
 					</div>
 				</div>
 
 				<div className="flex flex-col gap-4">
-					<h2 className="text-xl">About Me</h2>
-					<p className="font-semibold italic text-foreground">
-						Full stack software developer building responsive,
-						user-focused applications with Angular and React,
-						backed by strong data engineering skills — including
-						designing and executing ETL pipelines that consolidate
-						data across systems.
-					</p>
+					<h2 className="text-xl">Summary</h2>
 					<p className="text-muted-foreground">
-						Builds reusable UI component libraries with
-						AI-assisted development to help teams ship faster,
-						with a focus on turning complex data into clear,
-						usable interfaces.
+						Senior full stack developer with 10 years of experience
+						building Angular, React, and Node applications, owning
+						everything from database design and APIs to front end
+						logic and CSS. Led a critical data integration during
+						the Discover-to-Capital One merger, built applications
+						used by thousands of employees, and has mentored 8+
+						developers.
 					</p>
 				</div>
 
-				<div className="flex flex-col gap-4 border-t border-border pt-10">
+				<div className="flex flex-col gap-5 border-t border-border pt-10">
 					<h2 className="text-xl">Skills</h2>
-					<p className="text-sm text-muted-foreground">
-						Currently building with Angular; prior professional
-						experience with React.
-					</p>
-					<div className="flex flex-wrap gap-2">
-						{skills.map((skill, index) => (
-							<Badge key={skill} tone={tones[index % tones.length]}>
-								{skill}
-							</Badge>
-						))}
-					</div>
+					{skillGroups.map((group) => (
+						<div key={group.label} className="flex flex-col gap-2">
+							<h3 className="text-sm font-semibold">
+								{group.label}
+							</h3>
+							<div className="flex flex-wrap gap-2">
+								{group.skills.map((skill) => (
+									<Badge key={skill} tone={group.tone}>
+										{skill}
+									</Badge>
+								))}
+							</div>
+						</div>
+					))}
 				</div>
 
 				<div className="flex flex-col gap-8 border-t border-border pt-10">
@@ -148,11 +217,6 @@ const Resume = () => {
 									{job.location} · {job.dates}
 								</div>
 							</div>
-							{job.summary && (
-								<p className="text-sm leading-relaxed text-muted-foreground">
-									{job.summary}
-								</p>
-							)}
 							{job.highlights && (
 								<ul className="list-inside list-disc space-y-1 text-sm text-muted-foreground">
 									{job.highlights.map((highlight) => (
@@ -162,6 +226,33 @@ const Resume = () => {
 							)}
 						</div>
 					))}
+				</div>
+
+				<div className="flex flex-col gap-4 border-t border-border pt-10">
+					<h2 className="text-xl">Projects</h2>
+					<ul className="flex flex-col gap-3 text-sm text-muted-foreground">
+						{projects.map((project) => (
+							<li key={project.name}>
+								<span className="font-semibold text-foreground">
+									{project.name}
+								</span>{" "}
+								<span className="italic">({project.tech})</span>
+								{" — "}
+								{project.description}
+								{project.link && (
+									<>
+										{" "}
+										<a
+											href={project.link}
+											className="underline transition-colors hover:text-foreground"
+										>
+											{project.linkLabel}
+										</a>
+									</>
+								)}
+							</li>
+						))}
+					</ul>
 				</div>
 
 				<div className="flex flex-col gap-2 border-t border-border pt-10">
@@ -179,10 +270,10 @@ const Resume = () => {
 
 				<div
 					itemProp="datePublished"
-					dateTime="2026-09-17"
+					dateTime="2026-10-13"
 					className="text-right text-xs text-muted-foreground"
 				>
-					Last Updated September 2026
+					Last Updated October 2026
 				</div>
 			</div>
 		</>

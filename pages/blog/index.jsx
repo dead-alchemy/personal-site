@@ -4,6 +4,15 @@ import PostCard from "@/components/PostCard";
 
 export const blogEntries = [
   {
+    url: "gta_vi_cultural_symphony",
+    title: "GTA VI: A Cultural Symphony (Light Spoilers)",
+    description:
+      "Two weeks off with Grand Theft Auto VI, and why it feels like the whole orchestra playing at once.",
+    date: "12/1/2026",
+    category: "Reviews",
+    tone: "green",
+  },
+  {
     url: "rebuilding_dnicholas_me",
     title: "Rebuilding dnicholas.me: React, Markdown, and an AI Pair Programmer",
     description:

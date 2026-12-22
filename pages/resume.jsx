@@ -85,7 +85,8 @@ const jobs = [
 		location: "West Valley, UT",
 		dates: "August 2013 - July 2016",
 		highlights: [
-			"Helped customers find personal loans that fit their needs.",
+			"Helped customers find personal loans that fit their needs, then moved into software development at the same company.",
+			"Spotted a suspicious loan applicant during a call and traced him to several funded, unfunded, and known fraud accounts. Reported the pattern, which led to a process change that helped reduce the number of fraudulent loans being funded.",
 		],
 	},
 ];

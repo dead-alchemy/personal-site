@@ -12,11 +12,7 @@ const skillGroups = [
 			"Next.js",
 			"TypeScript",
 			"JavaScript",
-			"HTML",
 			"CSS",
-			"Material UI",
-			"Bootstrap",
-			"UI/UX and mockups",
 		],
 	},
 	{
@@ -27,7 +23,6 @@ const skillGroups = [
 			"Go",
 			"REST APIs",
 			"SQL",
-			"NoSQL",
 			"ETL pipelines",
 			"Tableau",
 			"SAS",
@@ -40,21 +35,19 @@ const skillGroups = [
 			"AWS",
 			"Docker",
 			"Jenkins",
-			"Bash",
 			"Git",
 			"Cloudflare Pages",
-			"Netlify",
+			"Claude",
 		],
 	},
 	{
 		label: "Practices",
 		tone: "red",
 		skills: [
-			"Agile/Scrum",
+			"Agile",
 			"Jest unit testing",
 			"Code review",
 			"Mentoring",
-			"AI-assisted development (Claude)",
 		],
 	},
 ];
@@ -65,26 +58,29 @@ const jobs = [
 		company: "Capital One",
 		companyNote: "formerly Discover Financial Services, acquired 2025",
 		location: "West Valley, UT",
-		dates: "July 2016 – Present",
+		dates: "July 2016 - Present",
 		highlights: [
-			"Own applications end to end, from database queries and Node APIs to AWS infrastructure, Angular and React front ends, and CSS styling.",
-			"Led the hierarchy data integration during the Discover-to-Capital One merger, designing the SQL queries and ETL pipelines that combined two hierarchy systems and fed 7 downstream teams, including 4 critical reporting systems, affecting 3,000+ users.",
-			"Built the Angular front end for the hierarchy application, giving 1,000+ managers a single view of team structure, roles, and job expectations.",
-			"Developed a memo assistant tool used by 300+ customer service agents, standardizing call notes across teams and saving each agent 2–3 hours per week (600+ hours weekly overall).",
-			"Built an attendance tracking application for 1,000+ users that combines HR data with team leader input to track tardies and no call/no shows, including the Node APIs, front end, and Tableau reporting.",
-			"Created an AI-assisted shared component library (Calendar, Table, and other reusable components) adopted by 2 teams with 26 developers, cutting initial component delivery time by 33–50%.",
-			"Migrated 5 internal applications from ColdFusion to React, including memo taking, coaching, and performance management tools, improving speed, reducing defects, and shortening development time.",
-			"Helped lead the team's transition from React to Angular, mentoring developers on Angular patterns and problem solving.",
-			"Mentored 8+ developers, onboarded 5 new team members, and led code reviews and pull requests; wrote Jest tests to meet an 80% coverage standard.",
+			"Build and maintain internal applications, including SQL queries, Node REST APIs in Docker, AWS infrastructure, and Angular and React front ends written in TypeScript, JavaScript, and CSS.",
+			"Work on an Agile team, using Git for version control and Jenkins to automate deployments.",
+			"Led the work to combine Discover's and Capital One's employee hierarchy data during the merger. Wrote the SQL and ETL pipelines that now supply that data to 7 teams.",
+			"Built the Angular front end for the hierarchy application, where 1,000+ managers look up team structure, roles, and job expectations.",
+			"Built a memo tool that 300+ customer service agents use to write consistent call notes. It saves each agent at least 2 hours a week.",
+			"Built an attendance tracker for 1,000+ users that records late arrivals and missed shifts, including the Node APIs, front end, and Tableau reports.",
+			"Used Claude Skills to automate package vulnerability updates, saving about 6 hours a month.",
+			"Built a shared library of components, such as calendars and tables, used by 26 developers on 2 teams.",
+			"Moved ETL jobs from SAS to Tableau Prep to fix recurring Snowflake connection failures.",
+			"Rebuilt 5 internal ColdFusion applications in React, including memo, coaching, and performance management tools.",
+			"Helped lead the team's move from React to Angular by teaching developers Angular patterns and helping them solve problems.",
+			"Mentored 8+ developers, onboarded 5 new team members, reviewed code, and wrote Jest tests to meet the team's 80% coverage standard.",
 		],
 	},
 	{
-		title: "Senior Sales Associate",
+		title: "Personal Loans Associate",
 		company: "Discover Financial Services",
 		location: "West Valley, UT",
-		dates: "August 2013 – July 2016",
+		dates: "August 2013 - July 2016",
 		highlights: [
-			"Matched customers to personal loan programs through needs assessment, building a foundation in client communication.",
+			"Helped customers find personal loans that fit their needs.",
 		],
 	},
 ];
@@ -94,19 +90,19 @@ const projects = [
 		name: "Blogging platform",
 		tech: "Next.js",
 		description:
-			"Blog that registers a \"like\" only after a reader scrolls through 90% of a post, rewarding real engagement over clicks.",
+			"A blog where a \"like\" only counts after the reader has scrolled through 90% of the post.",
 	},
 	{
 		name: "DaysToHalloween.com",
 		tech: "Cloudflare Pages",
 		description:
-			"Countdown site that switches to an interactive themed experience during Halloween.",
+			"A Halloween countdown that becomes an interactive themed page during the holiday.",
 	},
 	{
 		name: "Go Todo API",
 		tech: "Go, Gin",
 		description:
-			"REST API for managing tasks, with request validation, CORS handling, security headers, and environment-based configuration.",
+			"A REST API for creating and managing tasks.",
 		link: "https://github.com/dead-alchemy/go-todo",
 		linkLabel: "github.com/dead-alchemy/go-todo",
 	},
@@ -174,13 +170,11 @@ const Resume = () => {
 				<div className="flex flex-col gap-4">
 					<h2 className="text-xl">Summary</h2>
 					<p className="text-muted-foreground">
-						Senior full stack developer with 10 years of experience
-						building Angular, React, and Node applications, owning
-						everything from database design and APIs to front end
-						logic and CSS. Led a critical data integration during
-						the Discover-to-Capital One merger, built applications
-						used by thousands of employees, and has mentored 8+
-						developers.
+						I&apos;m a full stack developer with 10 years of experience at
+						Discover and now Capital One. I build internal tools with
+						Angular, React, Node, and SQL, and I work on everything from
+						the database to the front end. I&apos;ve also mentored 8+
+						developers and helped my team move from React to Angular.
 					</p>
 				</div>
 
@@ -213,7 +207,7 @@ const Resume = () => {
 								<div className="text-sm italic text-muted-foreground">
 									{job.company}
 									{job.companyNote && ` (${job.companyNote})`}
-									{" — "}
+									{" - "}
 									{job.location} · {job.dates}
 								</div>
 							</div>
@@ -237,7 +231,7 @@ const Resume = () => {
 									{project.name}
 								</span>{" "}
 								<span className="italic">({project.tech})</span>
-								{" — "}
+								{" - "}
 								{project.description}
 								{project.link && (
 									<>
@@ -270,10 +264,10 @@ const Resume = () => {
 
 				<div
 					itemProp="datePublished"
-					dateTime="2026-10-13"
+					dateTime="2026-12-21"
 					className="text-right text-xs text-muted-foreground"
 				>
-					Last Updated October 2026
+					Last Updated December 2026
 				</div>
 			</div>
 		</>

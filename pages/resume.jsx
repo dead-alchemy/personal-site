@@ -66,7 +66,7 @@ const jobs = [
 		highlights: [
 			"Build and maintain internal applications, including SQL queries, Node REST APIs in Docker, AWS infrastructure, and Angular and React front ends written in TypeScript, JavaScript, and CSS.",
 			"Led the work to combine Discover's and Capital One's employee hierarchy data during the merger. Wrote the SQL and ETL pipelines that supply it to 7 teams, and built the React front end that 1,000+ managers use to look up team structure, roles, and job expectations.",
-			"Helped convert a metrics reporting app from React to Angular. About 2,000 account managers and team leaders use it to review agent performance and coach their agents. Added caching that improved load time by 30%.",
+			"Helped convert a metrics reporting app from React to Angular. About 2,000 account managers and team leaders use it to review agent performance and coach their agents. I added caching that cut the time to move between pages from 1.5-2 seconds to about 0.5 seconds.",
 			"Built a memo tool that 300+ customer service agents use to write consistent call notes. It saves each agent at least 2 hours a week.",
 			"Built an attendance tracker for 1,000+ users that records late arrivals and missed shifts, including the Node APIs, front end, and Tableau reports.",
 			"Built a KPI reporting site that won an award at a 2023 company hackathon and was later released to production teams in customer service and back office at Discover. Users can see the metrics behind each KPI and check how it was calculated.",

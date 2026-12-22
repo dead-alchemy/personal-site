@@ -66,7 +66,7 @@ const jobs = [
 			"Built the Angular front end for the hierarchy application, where 1,000+ managers look up team structure, roles, and job expectations.",
 			"Built a memo tool that 300+ customer service agents use to write consistent call notes. It saves each agent at least 2 hours a week.",
 			"Built an attendance tracker for 1,000+ users that records late arrivals and missed shifts, including the Node APIs, front end, and Tableau reports.",
-			"Built an award-winning reporting site at the company's 2023 Innovation Day hackathon that later went live. It shows KPIs and the metrics behind each one, so people can check how the numbers were calculated.",
+			"Built a KPI reporting site that won an award at a 2023 company hackathon and was later released to business teams at Discover. Users can see the metrics behind each KPI and check how it was calculated.",
 			"Used Claude Skills to automate package vulnerability updates, saving about 6 hours a month.",
 			"Built a shared library of components, such as calendars and tables, used by 26 developers on 2 teams.",
 			"Moved ETL jobs from SAS to Tableau Prep to fix recurring Snowflake connection failures.",

@@ -12,6 +12,7 @@ const skillGroups = [
 			"Next.js",
 			"TypeScript",
 			"JavaScript",
+			"HTML",
 			"CSS",
 		],
 	},

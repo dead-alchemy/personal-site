@@ -14,9 +14,6 @@ const skillGroups = [
 			"JavaScript",
 			"HTML",
 			"CSS",
-			"Material UI",
-			"Bootstrap",
-			"UI/UX and mockups",
 		],
 	},
 	{
@@ -27,7 +24,10 @@ const skillGroups = [
 			"Go",
 			"REST APIs",
 			"SQL",
-			"NoSQL",
+			"MySQL",
+			"SQL Server",
+			"PostgreSQL",
+			"Snowflake",
 			"ETL pipelines",
 			"Tableau",
 			"SAS",
@@ -40,21 +40,19 @@ const skillGroups = [
 			"AWS",
 			"Docker",
 			"Jenkins",
-			"Bash",
 			"Git",
 			"Cloudflare Pages",
-			"Netlify",
+			"Claude",
 		],
 	},
 	{
 		label: "Practices",
 		tone: "red",
 		skills: [
-			"Agile/Scrum",
+			"Agile",
 			"Jest unit testing",
 			"Code review",
 			"Mentoring",
-			"AI-assisted development (Claude)",
 		],
 	},
 ];
@@ -65,26 +63,31 @@ const jobs = [
 		company: "Capital One",
 		companyNote: "formerly Discover Financial Services, acquired 2025",
 		location: "West Valley, UT",
-		dates: "July 2016 – Present",
+		dates: "July 2016 - Present",
 		highlights: [
-			"Own applications end to end, from database queries and Node APIs to AWS infrastructure, Angular and React front ends, and CSS styling.",
-			"Led the hierarchy data integration during the Discover-to-Capital One merger, designing the SQL queries and ETL pipelines that combined two hierarchy systems and fed 7 downstream teams, including 4 critical reporting systems, affecting 3,000+ users.",
-			"Built the Angular front end for the hierarchy application, giving 1,000+ managers a single view of team structure, roles, and job expectations.",
-			"Developed a memo assistant tool used by 300+ customer service agents, standardizing call notes across teams and saving each agent 2–3 hours per week (600+ hours weekly overall).",
-			"Built an attendance tracking application for 1,000+ users that combines HR data with team leader input to track tardies and no call/no shows, including the Node APIs, front end, and Tableau reporting.",
-			"Created an AI-assisted shared component library (Calendar, Table, and other reusable components) adopted by 2 teams with 26 developers, cutting initial component delivery time by 33–50%.",
-			"Migrated 5 internal applications from ColdFusion to React, including memo taking, coaching, and performance management tools, improving speed, reducing defects, and shortening development time.",
-			"Helped lead the team's transition from React to Angular, mentoring developers on Angular patterns and problem solving.",
-			"Mentored 8+ developers, onboarded 5 new team members, and led code reviews and pull requests; wrote Jest tests to meet an 80% coverage standard.",
+			"Build and maintain internal applications, including SQL queries, Node REST APIs in Docker, AWS infrastructure, and Angular and React front ends written in TypeScript, JavaScript, and CSS.",
+			"Led the work to combine Discover's and Capital One's employee hierarchy data during the merger. Wrote the SQL and ETL pipelines that supply it to 7 teams, and built the React front end that 1,000+ managers use to look up team structure, roles, and job expectations.",
+			"Helped convert a metrics reporting app from React to Angular. About 2,000 account managers and team leaders use it to review agent performance and coach their agents. I added caching that cut the time to move between pages from 1.5-2 seconds to about 0.5 seconds.",
+			"Built a memo tool that 300+ customer service agents use to write consistent call notes. It saves each agent at least 2 hours a week.",
+			"Built an attendance tracker for 1,000+ users that records late arrivals and missed shifts, including the Node APIs, front end, and Tableau reports.",
+			"Built a KPI reporting site that won an award at a 2023 company hackathon and was later released to production teams in customer service and back office at Discover. Users can see the metrics behind each KPI and check how it was calculated.",
+			"Rebuilt 5 internal ColdFusion applications in React, including memo, coaching, and performance management tools. Later helped lead the team's move to Angular by teaching developers Angular patterns.",
+			"Built a shared library of components, such as calendars and tables, used by 26 developers on 2 teams.",
+			"Tuned SQL queries and indexes in MySQL, SQL Server, and PostgreSQL, and built summary tables to speed up reporting.",
+			"Mentored 8+ developers, onboarded 5 new team members, reviewed code, and wrote Jest tests to meet the team's 80% coverage standard.",
+			"Work on an Agile team, using Git for version control and Jenkins to automate deployments.",
+			"Used Claude Skills to automate package vulnerability updates, saving about 6 hours a month.",
+			"Built ETL jobs and reports in SAS for Discover, then moved the ETL jobs to Tableau Prep to fix recurring Snowflake connection failures.",
 		],
 	},
 	{
-		title: "Senior Sales Associate",
+		title: "Personal Loans Associate",
 		company: "Discover Financial Services",
 		location: "West Valley, UT",
-		dates: "August 2013 – July 2016",
+		dates: "August 2013 - July 2016",
 		highlights: [
-			"Matched customers to personal loan programs through needs assessment, building a foundation in client communication.",
+			"Helped customers find personal loans that fit their needs, then moved into software development at the same company.",
+			"Spotted a suspicious loan applicant during a call and traced him to several funded, unfunded, and known fraud accounts. Reported the pattern, which led to a process change that helped reduce the number of fraudulent loans being funded.",
 		],
 	},
 ];
@@ -94,19 +97,19 @@ const projects = [
 		name: "Blogging platform",
 		tech: "Next.js",
 		description:
-			"Blog that registers a \"like\" only after a reader scrolls through 90% of a post, rewarding real engagement over clicks.",
+			"A blog where a \"like\" only counts after the reader has scrolled through 90% of the post.",
 	},
 	{
 		name: "DaysToHalloween.com",
 		tech: "Cloudflare Pages",
 		description:
-			"Countdown site that switches to an interactive themed experience during Halloween.",
+			"A Halloween countdown that becomes an interactive themed page during the holiday.",
 	},
 	{
 		name: "Go Todo API",
 		tech: "Go, Gin",
 		description:
-			"REST API for managing tasks, with request validation, CORS handling, security headers, and environment-based configuration.",
+			"A REST API for creating and managing tasks.",
 		link: "https://github.com/dead-alchemy/go-todo",
 		linkLabel: "github.com/dead-alchemy/go-todo",
 	},
@@ -174,13 +177,11 @@ const Resume = () => {
 				<div className="flex flex-col gap-4">
 					<h2 className="text-xl">Summary</h2>
 					<p className="text-muted-foreground">
-						Senior full stack developer with 10 years of experience
-						building Angular, React, and Node applications, owning
-						everything from database design and APIs to front end
-						logic and CSS. Led a critical data integration during
-						the Discover-to-Capital One merger, built applications
-						used by thousands of employees, and has mentored 8+
-						developers.
+						I&apos;m a full stack developer with 10 years of experience at
+						Discover and now Capital One. I build internal tools with
+						Angular, React, Node, and SQL, and I work on everything from
+						the database to the front end. I&apos;ve also mentored 8+
+						developers and helped my team move from React to Angular.
 					</p>
 				</div>
 
@@ -213,12 +214,13 @@ const Resume = () => {
 								<div className="text-sm italic text-muted-foreground">
 									{job.company}
 									{job.companyNote && ` (${job.companyNote})`}
-									{" — "}
+								</div>
+								<div className="text-sm text-muted-foreground">
 									{job.location} · {job.dates}
 								</div>
 							</div>
 							{job.highlights && (
-								<ul className="list-inside list-disc space-y-1 text-sm text-muted-foreground">
+								<ul className="list-outside list-disc space-y-2 pl-5 text-sm text-muted-foreground">
 									{job.highlights.map((highlight) => (
 										<li key={highlight}>{highlight}</li>
 									))}
@@ -237,7 +239,7 @@ const Resume = () => {
 									{project.name}
 								</span>{" "}
 								<span className="italic">({project.tech})</span>
-								{" — "}
+								{" - "}
 								{project.description}
 								{project.link && (
 									<>
@@ -256,7 +258,7 @@ const Resume = () => {
 				</div>
 
 				<div className="flex flex-col gap-2 border-t border-border pt-10">
-					<h2 className="text-xl">Education</h2>
+					<h2 className="text-xl">Education and Awards</h2>
 					<div>
 						<h3 className="text-lg font-semibold">
 							Bachelor of Science in Software Design and
@@ -266,14 +268,17 @@ const Resume = () => {
 							Wilmington University
 						</div>
 					</div>
+					<div className="pt-4">
+						<h3 className="text-lg font-semibold">Eagle Scout</h3>
+					</div>
 				</div>
 
 				<div
 					itemProp="datePublished"
-					dateTime="2026-10-13"
+					dateTime="2026-12-21"
 					className="text-right text-xs text-muted-foreground"
 				>
-					Last Updated October 2026
+					Last Updated December 2026
 				</div>
 			</div>
 		</>

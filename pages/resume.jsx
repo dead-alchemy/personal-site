@@ -212,12 +212,13 @@ const Resume = () => {
 								<div className="text-sm italic text-muted-foreground">
 									{job.company}
 									{job.companyNote && ` (${job.companyNote})`}
-									{" - "}
+								</div>
+								<div className="text-sm text-muted-foreground">
 									{job.location} · {job.dates}
 								</div>
 							</div>
 							{job.highlights && (
-								<ul className="list-inside list-disc space-y-1 text-sm text-muted-foreground">
+								<ul className="list-outside list-disc space-y-2 pl-5 text-sm text-muted-foreground">
 									{job.highlights.map((highlight) => (
 										<li key={highlight}>{highlight}</li>
 									))}
@@ -265,7 +266,9 @@ const Resume = () => {
 							Wilmington University
 						</div>
 					</div>
-					<h3 className="text-lg font-semibold">Eagle Scout</h3>
+					<div className="pt-4">
+						<h3 className="text-lg font-semibold">Eagle Scout</h3>
+					</div>
 				</div>
 
 				<div

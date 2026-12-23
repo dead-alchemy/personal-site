@@ -143,7 +143,7 @@ const Resume = () => {
 				<meta name="msapplication-TileColor" content="#0c457d"></meta>
 			</Head>
 
-			<div className="mx-auto flex w-full max-w-[720px] flex-col gap-10 bg-background px-4 py-12 sm:px-8 sm:py-16">
+			<div className="resume mx-auto flex w-full max-w-[720px] flex-col gap-10 bg-background px-4 py-12 sm:px-8 sm:py-16">
 				<div className="flex flex-col gap-2">
 					<h1 className="text-[32px] leading-tight sm:text-[40px]">
 						David Nicholas
@@ -188,11 +188,11 @@ const Resume = () => {
 				<div className="flex flex-col gap-5 border-t border-border pt-10">
 					<h2 className="text-xl">Skills</h2>
 					{skillGroups.map((group) => (
-						<div key={group.label} className="flex flex-col gap-2">
+						<div key={group.label} className="resume-skills flex flex-col gap-2">
 							<h3 className="text-sm font-semibold">
 								{group.label}
 							</h3>
-							<div className="flex flex-wrap gap-2">
+							<div className="resume-badges flex flex-wrap gap-2">
 								{group.skills.map((skill) => (
 									<Badge key={skill} tone={group.tone}>
 										{skill}
